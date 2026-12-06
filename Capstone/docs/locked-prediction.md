@@ -11,12 +11,12 @@
 
 ## My AI-off prediction — complete before the run
 
-- Date and time, including time zone: **[write here]**
-- Expected direction of base DCF value per share: **[write here]**
-- Expected direction of margin of safety: **[write here]**
-- Expected direction of the app's one-input downside value per share: **[write here]**
-- Which investment gate or committee action, if any, I expect to change, and why: **[write here]**
-- Causal explanation in my own words: **[write here]**
-- My uncertainty or a result that would surprise me: **[write here]**
+- Date and time, including time zone: 12/6/26 3:09pm eastern standard time
+- Expected direction of base DCF value per share: Decrease
+- Expected direction of margin of safety: Decrease
+- Expected direction of the app's one-input downside value per share: Decrease
+- Which investment gate or committee action, if any, I expect to change, and why: I think the margin of safety will decrease because the cost of capital is increasing so you have less cash to put aside.
+- Causal explanation in my own words: I think everything will decrease because the cost of capital is increasing so you have less resources to spend in other areas. 
+- My uncertainty or a result that would surprise me: I would be surprised if the margin of safety increased.
 
 After committing, copy the GitHub commit URL into `validation-and-ai-use.md` without changing this committed prediction.
