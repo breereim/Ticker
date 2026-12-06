@@ -12,8 +12,9 @@ This page tracks evidence still needed before the December 10 submission. It is 
 
 ## Student evidence and final checks
 
-- [ ] Read the course's `major-project-student-checklist.md` and the Brightspace assignment header; confirm the manifest rows, file names, points, and enforced deadline. The capstone-specific checklist was not available in the local folder when this page was written.
-- [ ] Decide and defend the draft 25% margin and 15% downside policy, the beta basis, and the final two-part recommendation. Refresh the dated evidence if the decision date changes.
+- [x] Reviewed the [course student checklist](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/major-project-student-checklist.md), [submission architecture](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/PROJECT-SUBMISSION-ARCHITECTURE.md), and Brightspace header. The capstone has 14 manifest rows and is due December 10, 2026 at 11:59 PM Eastern.
+- [x] The student confirmed the 25% margin and 15% downside policy and the two-part recommendation on December 6, 2026.
+- [ ] Defend the beta basis and investment thresholds to the committee, complete source checks, and refresh dated evidence if the decision date changes.
 - [x] The Purdue API run, exact prompt, unedited output, model ID, guard result, student's direct filing check, and student-owned evidence challenge are recorded in `validation-and-ai-use.md`. The app now labels the AI evidence as a capsule quote. The actual API call time was not captured, but the date and response were recorded.
 - [x] With AI assistance **off**, the student wrote and committed the directional prediction to GitHub before the designated WACC run. The commit URL, old/new input and units, expected and actual direction, decision effect, and causal correction are in `validation-and-ai-use.md`.
 - [ ] Obtain the Week 3 training-case inputs, if available, and reconcile the published $27.4974/share answer. Document any difference.
