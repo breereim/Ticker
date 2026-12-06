@@ -1,4 +1,4 @@
-AI use: OpenAI Codex helped adapt the Project 1 code, identify and document the Treasury correction, build tests, and draft this record. The app's in-system generative-AI route is Purdue GenAI Studio; a real API response is recorded below, and the student's judgment of it is pending.
+AI use: OpenAI Codex helped adapt the Project 1 code, identify and document the Treasury correction, build tests, and draft this record. The app's in-system generative-AI route is Purdue GenAI Studio; a real API response and the student's judgment of it are recorded below.
 
 The analysis and the committee decision are mine; this is educational work, not investment advice.
 
@@ -25,7 +25,7 @@ The reused engine's opening-balance, forecast balance-sheet, cash tie, minimum-c
 
 On December 3, 2026, `python cold_run.py` passed a fresh-temporary-directory check in Python isolated mode: engine startup, app HTML and frozen decision, corporate-to-investment revenue change, sector-beta contradiction, and deliberate invalid WACC/terminal-growth rejection. The dated result is in [cold-run-log.md](cold-run-log.md). The cold run did not call Purdue; the separate real API response is recorded below. The [generated frozen output](decision-output.md) shows the material model and decision results, including the saved Purdue classification, without running the app.
 
-**Pending validation:** reconcile the course Week 3 training-case answer of **27.4974/share** using its published inputs (those inputs are absent locally); obtain an independently dated JNJ beta or defend the sector choice; verify the price source and as-of matching; and complete the Locked Changed-Input Record below. The real AI-output challenge is documented above.
+**Pending validation:** reconcile the course Week 3 training-case answer of **27.4974/share** using its published inputs (those inputs are absent locally); obtain an independently dated JNJ beta or defend the sector choice; and verify the price source and as-of matching. The Locked Changed-Input Record is completed below.
 
 ## In-app generative AI and guard
 
@@ -64,11 +64,28 @@ On December 3, 2026, the student ran the app's **Review with Purdue API** action
 
 **Student-owned challenge and correction, confirmed December 3, 2026:** The student agreed to challenge the AI output's evidentiary support. Purdue's `evidence` field quotes the analyst-written capsule exactly, but that text is **not** a verbatim line from the SEC filing. The student checked the filing's talc discussion and found independent support for the substantive conclusion. The student therefore accepts `ongoing` but corrects how the evidence is presented: the app now labels the AI evidence as a *capsule quote* and directs the reader to check the filing separately. The student's further condition is that “may exceed” not be treated as a prediction that costs will exceed the reserve. The raw Purdue response above is preserved unchanged. This is a challenge to source support and presentation, not a claim that the AI selected the wrong category.
 
-## Locked Changed-Input Record — student-owned, pending
+## Locked Changed-Input Record — completed December 6, 2026
 
-The student must turn AI assistance **off**, write a directional prediction with old/new input values and units, expected base/downside/action changes, and timestamp it in [locked-prediction.md](locked-prediction.md). Commit that prediction to GitHub **before** making the designated run. Then preserve the immutable pre-run commit URL, actual before/after outputs, decision effect, reconciliation, and any failure diagnosis here. This file intentionally contains **no AI-authored prediction or invented commit**. An exploratory beta audit or automated test does not satisfy the locked record.
+**Pre-run lock.** The student wrote the prediction with AI assistance off at **3:09 PM EST** and committed [locked-prediction.md](locked-prediction.md) to GitHub at **3:20 PM EST**, before the designated run. The immutable [pre-run commit is `ff8a81a4fb62a6d8ca499723a721c60b7b1b9b5b`](https://github.com/breereim/Ticker/commit/ff8a81a4fb62a6d8ca499723a721c60b7b1b9b5b). Codex verified its GitHub timestamp and contents before running the test. The student's wording was transcribed into the local copy afterward; the committed prediction was not revised.
 
-The prepared one-input test changes WACC from its displayed 5.98% base to 6.48%, with other inputs fixed. These values identify the test only; the directional prediction belongs to the student and must be written before the run.
+**Fixed conditions and input.** JNJ common stock; September 10, 2026 frozen close of **$266.35/share**; legacy beta basis; base revenue-growth path of **5.0%, 4.0%, 4.0%, 3.5%, 3.0%**; **3.0%** terminal growth; matching price and valuation dates; and **no active AI review** in the fresh app session. Only WACC changed, from an actual base of **5.9803387713%** (displayed **5.98%**) to **6.48%**, approximately **+50 basis points** on the displayed values. The app's separate downside calculation continued to add 75 basis points to each WACC.
+
+**Student's locked prediction.** Base DCF value/share, margin of safety, and the app's one-input downside value/share would all **decrease**. For the gate/action field, the student wrote, “I think the margin of safety will decrease because the cost of capital is increasing so you have less cash to put aside.” The prediction did not explicitly name a pass/fail gate change or an action change; that omission is preserved rather than retroactively filled in. The student's full wording, including causal explanation and uncertainty, remains in the pre-run commit.
+
+**Execution.** At approximately **3:23 PM EST** on December 6, 2026, Codex started the local `app.py` server in a fresh process, read `/api/state` for the unmodified base, then sent one `/api/evaluate` request with WACC `0.0648` and the fixed conditions above. No Purdue API request was made during this run. The app's opening-balance, filing-input, forecast-balance-sheet, cash-flow, and minimum-cash checks passed in the changed case.
+
+| Output / gate | Before: 5.9803387713% WACC | After: 6.48% WACC | Result |
+|---|---:|---:|---|
+| Base DCF value/share | $359.78 | $306.66 | Decreased, as predicted |
+| Margin of safety at $266.35 price | 25.97% | 13.14% | Decreased, as predicted |
+| Base margin at least 25% | PASS | FAIL | Numerical gate changed |
+| App's separate downside WACC | 6.7303387713% | 7.23% | +75 bp relative to each base |
+| One-input downside value/share | $285.39 | $250.48 | Decreased, as predicted |
+| Downside return from frozen price | +7.15% | −5.96% | Decreased; 15% maximum-loss gate still passes |
+| Committee action | WATCH / DEFER | WATCH / DEFER | No change; beta and disclosure gates were already closed |
+| System verdict | REVISE BEFORE DECISION USE | REVISE BEFORE DECISION USE | No change |
+
+**Reconciliation and correction.** All three predicted output directions occurred. The 25% margin gate switched from pass to fail, while the overall action stayed WATCH / DEFER. The student's explanation treated a higher WACC as leaving less cash to spend. In this test WACC is a **discount rate**, not a cash expense: the five forecast FCFF amounts did not change. Their present value and the terminal value fell because the same cash flows were discounted more heavily, lowering DCF/share and margin of safety. This is a post-run clarification, not an edit to the student's locked prediction. There was no software failure or unexpected output direction.
 
 ## Limits
 
