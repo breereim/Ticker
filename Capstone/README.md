@@ -46,6 +46,6 @@ The seven tests include a corporate-to-investment changed-input response, beta r
 
 ## Decision limits and next evidence
 
-This working build cannot establish a JNJ-specific beta at the frozen date, current JNJ cash/debt from the FY2025 opening bridge, or unaccrued litigation cash costs. The 5% ERP and draft investment thresholds require the student's defense. The system verdict stays **revise** on the frozen base. The [Locked Changed-Input prediction form](docs/locked-prediction.md) must be completed by the student **with AI off and committed to GitHub before its designated run**. Videos, transcripts, and final submission links also remain to be completed.
+This working build cannot establish a JNJ-specific beta at the frozen date, current JNJ cash/debt from the FY2025 opening bridge, or unaccrued litigation cash costs. The 5% ERP and draft investment thresholds require the student's defense. The system verdict stays **revise** on the frozen base. The student completed the [AI-off prediction](docs/locked-prediction.md) and committed it before the designated WACC run; the results and reconciliation are in [the validation record](docs/validation-and-ai-use.md). Videos, transcripts, and final submission links remain to be completed.
 
 Use [submission readiness](docs/submission-readiness.md) to track the remaining evidence and final access checks.
