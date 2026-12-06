@@ -4,7 +4,7 @@ The analysis and the committee decision are mine; this is educational work, not 
 
 # JNJ integrated decision workbench — capstone working version
 
-**Working committee action:** watch/defer JNJ. **System verdict:** revise before decision use. These are draft conclusions for the student's review. The frozen analysis uses JNJ common stock, the September 10, 2026 $266.35/share price, FY2025 filing-based starting balances, and a five-year FCFF DCF. A newer price can be entered with its date as a scenario, but the app marks a price/valuation date mismatch and will not treat that as a current investment decision.
+**Committee action:** watch/defer JNJ. **System verdict:** revise before decision use. The student confirmed both recommendations and the 25% margin and 15% downside gates on December 6, 2026. The frozen analysis uses JNJ common stock, the September 10, 2026 $266.35/share price, FY2025 filing-based starting balances, and a five-year FCFF DCF. A newer price can be entered with its date as a scenario, but the app marks a price/valuation date mismatch and will not treat that as a current investment decision.
 
 ## Start the Python web app
 
@@ -24,7 +24,7 @@ Open <http://127.0.0.1:8765> if the browser does not open automatically. To use 
 
 ## What passes between components
 
-The reused Project 1 pro-forma and FCFF engine in `jnj_project1_fcff.py` produces five-year FCFF, per-share valuation, WACC, and accounting checks. `decision.py` consumes those outputs, computes `margin of safety = 1 - observed price / DCF value`, and reruns the *same forecast* at WACC +75 basis points for a single-input downside value. It applies draft 25% minimum margin and 15% maximum downside-loss gates. `ai_review.py` asks Purdue to interpret a sourced litigation disclosure; code checks its JSON and exact evidence span before the classification enters the decision gate. Invalid or absent review keeps that gate closed.
+The reused Project 1 pro-forma and FCFF engine in `jnj_project1_fcff.py` produces five-year FCFF, per-share valuation, WACC, and accounting checks. `decision.py` consumes those outputs, computes `margin of safety = 1 - observed price / DCF value`, and reruns the *same forecast* at WACC +75 basis points for a single-input downside value. It applies the student's 25% minimum margin and 15% maximum downside-loss gates. `ai_review.py` asks Purdue to interpret a sourced litigation disclosure; code checks its JSON and exact evidence span before the classification enters the decision gate. Invalid or absent review keeps that gate closed.
 
 The app shows an action for JNJ and a separate verdict on the system. The price date, beta basis, source review, and accounting checks can block action even when the base DCF appears attractive. The sector beta comparisons are source-based stress cases, not JNJ-specific estimates. They sharply lower the DCF, as documented in [the valuation input audit](docs/valuation-input-audit.md).
 
@@ -46,6 +46,6 @@ The seven tests include a corporate-to-investment changed-input response, beta r
 
 ## Decision limits and next evidence
 
-This working build cannot establish a JNJ-specific beta at the frozen date, current JNJ cash/debt from the FY2025 opening bridge, or unaccrued litigation cash costs. The 5% ERP and draft investment thresholds require the student's defense. The system verdict stays **revise** on the frozen base. The student completed the [AI-off prediction](docs/locked-prediction.md) and committed it before the designated WACC run; the results and reconciliation are in [the validation record](docs/validation-and-ai-use.md). Videos, transcripts, and final submission links remain to be completed.
+This working build cannot establish a JNJ-specific beta at the frozen date, current JNJ cash/debt from the FY2025 opening bridge, or unaccrued litigation cash costs. The 5% ERP and student-selected investment thresholds remain open to committee challenge. The system verdict stays **revise** on the frozen base. The student completed the [AI-off prediction](docs/locked-prediction.md) and committed it before the designated WACC run; the results and reconciliation are in [the validation record](docs/validation-and-ai-use.md). Videos, transcripts, and final submission links remain to be completed.
 
 Use [submission readiness](docs/submission-readiness.md) to track the remaining evidence and final access checks.
