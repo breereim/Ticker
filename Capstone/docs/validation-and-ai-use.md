@@ -13,7 +13,7 @@ The frozen decision date is September 10, 2026. FY2025 JNJ filing figures and th
 | 4.84% labeled ten-year Treasury | 4.95% ten-year Treasury on September 10, 2026 | Source-table maturity correction found during AI-assisted audit; student must verify the source before final submission. |
 | Beta 0.24, unnamed provider | Retained but flagged unverified; dated 0.91/0.98 sector comparison added | Professor feedback challenged beta; NYU Stern supplies pre-valuation sector comparators, not a JNJ-specific beta. |
 | Stacked low/high scenarios | One-input WACC +75 bp downside supplies investment gate | Professor feedback called for causal cases. The original stacked outputs remain historical and do not set the capstone action. |
-| Valuation dashboard with conditional prose action | Corporate outputs feed explicit investment gates and a separate system verdict | Capstone integration requirement; draft thresholds remain a student decision. |
+| Valuation dashboard with conditional prose action | Corporate outputs feed explicit investment gates and a separate system verdict | Capstone integration requirement; the student confirmed the thresholds on December 6, 2026. |
 
 ## Executed checks
 
@@ -87,6 +87,10 @@ On December 3, 2026, the student ran the app's **Review with Purdue API** action
 
 **Reconciliation and correction.** All three predicted output directions occurred. The 25% margin gate switched from pass to fail, while the overall action stayed WATCH / DEFER. The student's explanation treated a higher WACC as leaving less cash to spend. In this test WACC is a **discount rate**, not a cash expense: the five forecast FCFF amounts did not change. Their present value and the terminal value fell because the same cash flows were discounted more heavily, lowering DCF/share and margin of safety. This is a post-run clarification, not an edit to the student's locked prediction. There was no software failure or unexpected output direction.
 
+## Student policy judgment
+
+On December 6, 2026, after reviewing the four proposed calls, the student confirmed the **25% minimum margin of safety**, **15% maximum downside loss**, **WATCH / DEFER** JNJ action, and **REVISE BEFORE DECISION USE** system verdict. The threshold values are student-selected policy choices; the student did not claim they were statistically calibrated. Committee review and the separate input-provenance work remain open. This confirmation occurred after the locked changed-input run and does not alter the pre-run prediction or observed results.
+
 ## Limits
 
-The model combines a September 2026 decision date with FY2025 opening cash/debt because a sourced interim bridge has not yet been incorporated. A later observed price does not refresh the DCF's operating forecast or capital weights; the app closes the date-alignment gate. The 0.24 JNJ beta remains unverified; sector betas represent different companies. The 5% ERP, 4.5% debt coupon proxy, 3% terminal growth, and draft 25%/15% investment thresholds require defense. About 87% of enterprise value is terminal value. AI disclosure classification cannot quantify legal loss. No live allocation or trade is authorized by this educational app.
+The model combines a September 2026 decision date with FY2025 opening cash/debt because a sourced interim bridge has not yet been incorporated. A later observed price does not refresh the DCF's operating forecast or capital weights; the app closes the date-alignment gate. The 0.24 JNJ beta remains unverified; sector betas represent different companies. The 5% ERP, 4.5% debt coupon proxy, 3% terminal growth, and student-selected 25%/15% investment thresholds require defense before committee use. About 87% of enterprise value is terminal value. AI disclosure classification cannot quantify legal loss. No live allocation or trade is authorized by this educational app.
