@@ -6,8 +6,8 @@ from math import isfinite
 from jnj_project1_fcff import dcf
 
 VALUATION_DATE = date(2026, 9, 10)
-DEFAULT_MIN_MARGIN = 0.25  # Draft committee policy; student must defend.
-DEFAULT_MAX_DOWNSIDE = 0.15  # Draft maximum loss to a one-input WACC stress.
+DEFAULT_MIN_MARGIN = 0.25  # Student confirmed Dec 6, 2026; committee challenge remains.
+DEFAULT_MAX_DOWNSIDE = 0.15  # Student confirmed Dec 6, 2026; one-input WACC stress.
 WACC_STRESS = 0.0075  # +75 basis points, holding operating forecasts fixed.
 
 
@@ -73,7 +73,7 @@ def evaluate_decision(model: dict, *, price: float, price_date: str,
         "downside_value": downside_value,
         "downside_return_from_price": downside_return,
         "policy": {"minimum_margin": min_margin, "maximum_downside": max_downside,
-                   "status": "draft; requires student/committee defense"},
+                   "status": "student-confirmed December 6, 2026; proposed for committee use"},
         "gates": gates,
         "failed_gates": [name for name, passed in gates.items() if not passed],
         "cannot_establish": [
