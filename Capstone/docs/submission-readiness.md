@@ -1,25 +1,29 @@
 # Capstone submission readiness
 
-This page tracks evidence still needed before the December 10 submission. It is a working checklist, not a substitute for the course's student checklist or Brightspace header.
+This page separates completed evidence from open work and decision limitations. The [course student checklist](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/major-project-student-checklist.md) and Brightspace header govern submission. The capstone is due December 10, 2026 at 11:59 PM Eastern.
 
-## Locally prepared
+## Completed and documented
 
-- Reused Project 1 JNJ three-statement and FCFF engine in `jnj_project1_fcff.py`; the separate Project 1 and Project 2 folders are unchanged.
-- Integrated local Python web app with a margin-of-safety and one-input downside decision layer.
-- Guarded Purdue API route and documented exact manual prompt.
-- Draft decision memo, validation/AI-use record, launch post, video plan, input audit, generated frozen decision output, and copied Project 1 support documents.
-- Seven passing automated tests and a fresh-directory cold run, including a cross-component beta contradiction and shared-date failure.
+- [x] Reused the Project 1 JNJ three-statement and FCFF engine in `jnj_project1_fcff.py`. The separate Project 1 and Project 2 folders were not changed; no Project 2 code is used.
+- [x] Built a locally runnable Python web app that passes corporate valuation outputs to a margin-of-safety and one-input WACC downside decision layer. The app shows separate JNJ action and system-use recommendations.
+- [x] Ran seven automated tests and a fresh-directory cold run, including a cross-component beta contradiction and shared-date failure. The run and checks are documented in `validation-and-ai-use.md` and `cold-run-log.md`.
+- [x] Recorded the real Purdue API response, exact prompt, output guard, source check, and the student's challenge to the AI evidence label. The app now identifies the quoted evidence as text from the analyst's capsule, not a verbatim SEC quote.
+- [x] Committed the student's AI-off changed-input prediction to GitHub before the designated WACC run. `validation-and-ai-use.md` records the commit, input change, observed outputs, decision effect, and correction to the causal explanation.
+- [x] Checked the September 10 unadjusted JNJ price and ten-year Treasury rate, January 2026 sector-beta and ERP comparisons, and FY2025 SEC talc disclosure against dated sources on December 9, 2026. These checks are detailed in `validation-and-ai-use.md`; they do **not** verify JNJ's 0.24 beta.
+- [x] The student confirmed the 25% margin-of-safety and 15% modeled-downside thresholds and the two-part recommendation on December 6, 2026. These are committee policy choices, not observed facts or guarantees.
 
-## Student evidence and final checks
+## Decision limitations that remain
 
-- [x] Reviewed the [course student checklist](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/major-project-student-checklist.md), [submission architecture](https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/PROJECT-SUBMISSION-ARCHITECTURE.md), and Brightspace header. The capstone has 14 manifest rows and is due December 10, 2026 at 11:59 PM Eastern.
-- [x] The student confirmed the 25% margin and 15% downside policy and the two-part recommendation on December 6, 2026.
-- [ ] Defend the beta basis and investment thresholds to the committee, complete source checks, and refresh dated evidence if the decision date changes.
-- [x] The Purdue API run, exact prompt, unedited output, model ID, guard result, student's direct filing check, and student-owned evidence challenge are recorded in `validation-and-ai-use.md`. The app now labels the AI evidence as a capsule quote. The actual API call time was not captured, but the date and response were recorded.
-- [x] With AI assistance **off**, the student wrote and committed the directional prediction to GitHub before the designated WACC run. The commit URL, old/new input and units, expected and actual direction, decision effect, and causal correction are in `validation-and-ai-use.md`.
-- [ ] Obtain the Week 3 training-case inputs, if available, and reconcile the published $27.4974/share answer. Document any difference.
-- [ ] Verify the named/date-stamped beta and ERP evidence, the September 10 price source, and the SEC disclosure capsule against their original sources.
-- [ ] Record three videos with face on camera, transcript enabled, and the required opening statements. Video 3 must open with the app running live. Upload to YouTube as Unlisted or Public, and attach or link corrected transcripts.
-- [ ] Create the final manifest with GitHub links for every nonvideo location and YouTube links for videos. Attach the same required Markdown files in Brightspace. Check links and access from a signed-out browser.
+- **JNJ-specific beta 0.24 is unverified.** Project 1 did not retain a named, dated provider or reproducible estimation method. The dated 0.91 healthcare-products and 0.98 pharmaceutical industry betas are sensitivity comparators, not validated JNJ replacements. At the frozen $266.35 price, the 0.24-beta base gives $359.78/share and a 25.97% margin of safety, while those sector-beta stresses give about $170.60 and $161.43/share. That reversal makes the favorable base margin unreliable as an initiation basis. Keep **WATCH / DEFER** for JNJ and **REVISE BEFORE DECISION USE** for the system until a dated JNJ beta or an explicitly justified proxy is accepted and the valuation and gates are rerun.
+- The Purdue review classifies talc exposure as `ongoing`. The filing does not establish a bound on possible loss beyond amounts accrued. The AI result cannot estimate the loss, so the disclosure gate remains closed and also supports watch/defer.
+- The model uses FY2025 opening balances for a September 2026 decision date. It does not establish an interim cash/debt bridge or current forecast accuracy. The 5% ERP, 4.5% debt-cost proxy, 3% terminal growth, and committee thresholds still require defense before decision use.
+- **Course training-case reconciliation is not completed.** The published Week 3 answer is $27.4974/share, but its input set was not available locally. Do not describe this as a passed known-answer test. If the inputs become available, run and document the reconciliation or explain the missing evidence. It is an additional validation opportunity, not one of the capstone's seven base requirements.
 
-The local environment has a Python interpreter in `..\.venv\Scripts\python.exe`, but no `git` command was available on PATH during this session. The AI-off prediction commit and post-run document updates were verified on GitHub on December 6, 2026; no YouTube upload or Brightspace submission is claimed here.
+## Submission work still open
+
+- [ ] Explain the beta limitation, sector sensitivity, and student-selected thresholds in the committee video. Refresh dated evidence if the decision date changes.
+- [ ] Record three face-on-camera videos with the required opening statements and transcripts enabled. Video 3 must open with the app running live. Upload as Unlisted or Public and attach or link corrected transcripts.
+- [ ] Finish the 14-row manifest with GitHub links for every nonvideo location, YouTube links, durations, and timestamp index. Upload the latest local Markdown files, including this checklist, and verify access while signed out.
+- [ ] Attach the required Markdown files and transcripts in Brightspace and submit the manifest there.
+
+The local environment has a Python interpreter at `..\.venv\Scripts\python.exe`. No YouTube upload or Brightspace submission is claimed by this checklist.
