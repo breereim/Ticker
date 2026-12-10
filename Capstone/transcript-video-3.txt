@@ -41,5 +41,6 @@ Source: local recording; speech-to-text corrected for names and finance terms.
 [06:11] If better supported inputs put value below price, then the action becomes to then the action becomes to not initiate and for the system, I would reconsider conditional approval.
 [06:24] Once those inputs, source dates, and policy thresholds are resolved, I would consider conditional approval. I would keep revise while material inputs remain unsupported, defer if a necessary source is temporarily unavailable, and reject if the accounting or shared-input checks cannot be repaired.
 [06:42] The system cannot establish current cash and debt from the 2025 fiscal year starting balances forecast accuracy or unaccrued legal losses and about 80% of the enterprise value comes from terminal value.
+[Editorial clarification, not spoken: I said “about 80%”; the model and memo report 87.2% terminal-value share.]
 [06:57] So discount rate and growth assumptions matter a lot.
 [07:01] The course training case reconciliation is not done and I do not count it as a passed test with the lack of data.
