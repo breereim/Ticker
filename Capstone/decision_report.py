@@ -47,7 +47,7 @@ def render() -> str:
               "| Basis | Beta | WACC | DCF/share |", "|---|---:|---:|---:|"]
     lines += [f"| {row['label']} | {row['beta']:.2f} | {row['wacc']:.2%} | ${row['value_per_share']:.2f} |"
               for row in rows]
-    lines += ["", "The sector rows are January 2026 industry comparators, not JNJ-specific beta estimates. The recorded Purdue API response is validated again for this report: its `ongoing` status keeps the disclosure-risk-bounded gate closed. The student confirmed the 25% margin and 15% downside thresholds on December 6, 2026; the committee may still challenge the policy. The old Project 1 stacked low/high cases do not feed this investment action.", ""]
+    lines += ["", "The sector rows are January 2026 industry comparators, not JNJ-specific beta estimates. I validated the recorded Purdue API response again for this report: its `ongoing` status keeps the disclosure-risk-bounded gate closed. I confirmed the 25% margin and 15% downside thresholds on December 6, 2026; the committee may still challenge my policy. The old Project 1 stacked low/high cases do not feed this investment action.", ""]
     return "\n".join(lines)
 
 
