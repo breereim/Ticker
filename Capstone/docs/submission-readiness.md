@@ -7,10 +7,14 @@ This page separates completed evidence from open work and decision limitations. 
 - [x] Reused the Project 1 JNJ three-statement and FCFF engine in `jnj_project1_fcff.py`. The separate Project 1 and Project 2 folders were not changed; no Project 2 code is used.
 - [x] Built a locally runnable Python web app that passes corporate valuation outputs to a margin-of-safety and one-input WACC downside decision layer. The app shows separate JNJ action and system-use recommendations.
 - [x] Ran seven automated tests and a fresh-directory cold run, including a cross-component beta contradiction and shared-date failure. The run and checks are documented in `validation-and-ai-use.md` and `cold-run-log.md`.
-- [x] Recorded the real Purdue API response, exact prompt, output guard, source check, and the student's challenge to the AI evidence label. The app now identifies the quoted evidence as text from the analyst's capsule, not a verbatim SEC quote.
-- [x] Committed the student's AI-off changed-input prediction to GitHub before the designated WACC run. `validation-and-ai-use.md` records the commit, input change, observed outputs, decision effect, and correction to the causal explanation.
+- [x] I recorded the real Purdue API response, exact prompt, output guard, source check, and my challenge to the AI evidence label. The app now identifies the quoted evidence as text from my analyst summary, not a verbatim SEC quote.
+- [x] I committed my AI-off changed-input prediction to GitHub before the designated WACC run. `validation-and-ai-use.md` records the commit, input change, observed outputs, decision effect, and correction to my causal explanation.
 - [x] Checked the September 10 unadjusted JNJ price and ten-year Treasury rate, January 2026 sector-beta and ERP comparisons, and FY2025 SEC talc disclosure against dated sources on December 9, 2026. These checks are detailed in `validation-and-ai-use.md`; they do **not** verify JNJ's 0.24 beta.
-- [x] The student confirmed the 25% margin-of-safety and 15% modeled-downside thresholds and the two-part recommendation on December 6, 2026. These are committee policy choices, not observed facts or guarantees.
+- [x] I confirmed the 25% margin-of-safety and 15% modeled-downside thresholds and the two-part recommendation on December 6, 2026. These are committee policy choices, not observed facts or guarantees.
+- [x] I uploaded three playable YouTube videos: [Video 1](https://youtu.be/3sUIZcGjdFA) at 5:06, [Video 2](https://youtu.be/IdEtfvmlGRQ) at 8:05, and [Video 3](https://youtu.be/OYCMYH9EaS8) at 7:24. All are within their respective time limits. I checked the local recordings: each shows my face at the opening, and Video 3 opens with the running app.
+- [x] I prepared timestamped transcript files from the local recordings, corrected finance terms and file names against the app and scripts, and uploaded all three to GitHub under `Capstone/`. Matching `docs/captions-video-1.srt`, `docs/captions-video-2.srt`, and `docs/captions-video-3.srt` files are ready for YouTube Studio. I still need to review the transcripts against the audio.
+- [x] Video 3 discusses the beta limitation, the selected numerical thresholds, and why the action remains watch/defer after a margin gate fails.
+- [x] I documented Video 3's “about 80%” terminal-value statement as an imprecise spoken approximation; the analysis uses 87.2%. The Video 3 transcript preserves the spoken wording and marks the correction as editorial.
 
 ## Decision limitations that remain
 
@@ -21,9 +25,10 @@ This page separates completed evidence from open work and decision limitations. 
 
 ## Submission work still open
 
-- [ ] Explain the beta limitation, sector sensitivity, and student-selected thresholds in the committee video. Refresh dated evidence if the decision date changes.
-- [ ] Record three face-on-camera videos with the required opening statements and transcripts enabled. Video 3 must open with the app running live. Upload as Unlisted or Public and attach or link corrected transcripts.
-- [ ] Finish the 14-row manifest with GitHub links for every nonvideo location, YouTube links, durations, and timestamp index. Upload the latest local Markdown files, including this checklist, and verify access while signed out.
+- [ ] Refresh dated evidence if the decision date changes.
+- [ ] Check the spoken and on-screen opening statements, visibility settings, and captions on YouTube. Videos 1 and 2 exposed automatic caption tracks when checked; Video 3 did not. Upload or enable Video 3 captions and attach or link the reviewed transcript files.
+- [ ] Video 3 shows both required statements in the app at the opening, but its spoken opening does not repeat the ownership and education statement. Decide whether the visible statement satisfies the course instruction; rerecord if a spoken opening is required.
+- [ ] Verify the manifest's GitHub and YouTube links while signed out. The caption files remain local for YouTube Studio.
 - [ ] Attach the required Markdown files and transcripts in Brightspace and submit the manifest there.
 
 The local environment has a Python interpreter at `..\.venv\Scripts\python.exe`. No YouTube upload or Brightspace submission is claimed by this checklist.
