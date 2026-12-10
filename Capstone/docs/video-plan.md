@@ -1,4 +1,4 @@
-# Recording plan — student review required
+# Recording plan — archived pre-recording notes
 
 All three videos must be uploaded to YouTube as **Unlisted or Public**, never Private, with your face on camera and transcripts enabled. Put the corrected transcripts or their GitHub links in the repository. The opening disclosure below is a draft: update it after your real Purdue interaction and say only what you actually did.
 
