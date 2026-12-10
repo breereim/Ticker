@@ -1,10 +1,10 @@
-AI use: OpenAI Codex helped adapt the Project 1 model, build the decision and validation code, research source corrections, and draft these documents. The app uses Purdue GenAI Studio for a guarded disclosure review; its real output and the student's initial judgment are recorded.
+AI use: OpenAI Codex helped me adapt the Project 1 model, build the decision and validation code, research source corrections, and draft these documents. The app uses Purdue GenAI Studio for a guarded disclosure review; I recorded its real output and my initial judgment.
 
 The analysis and the committee decision are mine; this is educational work, not investment advice.
 
-# JNJ integrated decision workbench — capstone working version
+# JNJ integrated decision workbench
 
-**Committee action:** watch/defer JNJ. **System verdict:** revise before decision use. The student confirmed both recommendations and the 25% margin and 15% downside gates on December 6, 2026. The frozen analysis uses JNJ common stock, the September 10, 2026 $266.35/share price, FY2025 filing-based starting balances, and a five-year FCFF DCF. A newer price can be entered with its date as a scenario, but the app marks a price/valuation date mismatch and will not treat that as a current investment decision.
+**Committee action:** watch/defer JNJ. **System verdict:** revise before decision use. I confirmed both recommendations and the 25% margin and 15% downside gates on December 6, 2026. The frozen analysis uses JNJ common stock, the September 10, 2026 $266.35/share price, FY2025 filing-based starting balances, and a five-year FCFF DCF. A newer price can be entered with its date as a scenario, but the app marks a price/valuation date mismatch and will not treat that as a current investment decision.
 
 ## Start the Python web app
 
@@ -24,11 +24,11 @@ Open <http://127.0.0.1:8765> if the browser does not open automatically. To use 
 
 ## What passes between components
 
-The reused Project 1 pro-forma and FCFF engine in `jnj_project1_fcff.py` produces five-year FCFF, per-share valuation, WACC, and accounting checks. `decision.py` consumes those outputs, computes `margin of safety = 1 - observed price / DCF value`, and reruns the *same forecast* at WACC +75 basis points for a single-input downside value. It applies the student's 25% minimum margin and 15% maximum downside-loss gates. `ai_review.py` asks Purdue to interpret a sourced litigation disclosure; code checks its JSON and exact evidence span before the classification enters the decision gate. Invalid or absent review keeps that gate closed.
+The reused Project 1 pro-forma and FCFF engine in `jnj_project1_fcff.py` produces five-year FCFF, per-share valuation, WACC, and accounting checks. `decision.py` consumes those outputs, computes `margin of safety = 1 - observed price / DCF value`, and reruns the *same forecast* at WACC +75 basis points for a single-input downside value. It applies my 25% minimum margin and 15% maximum downside-loss gates. `ai_review.py` asks Purdue to interpret a sourced litigation disclosure; code checks its JSON and exact evidence span before the classification enters the decision gate. Invalid or absent review keeps that gate closed.
 
 The app shows an action for JNJ and a separate verdict on the system. The price date, beta basis, source review, and accounting checks can block action even when the base DCF appears attractive. The sector beta comparisons are source-based stress cases, not JNJ-specific estimates. They sharply lower the DCF, as documented in [the valuation input audit](docs/valuation-input-audit.md).
 
-The [frozen decision output](docs/decision-output.md) records the material inputs, gate results, and two-part recommendation without requiring the app to run. Regenerate it with `python decision_report.py` after changing the model or decision rules.
+The [frozen decision output](docs/decision-output.md) records the material inputs, gate results, and two-part recommendation without requiring the app to run. Regenerate it with `python decision_report.py` after changing the model or decision rules. The [submission manifest](submission-manifest.md) links the evidence bundle.
 
 ## Reuse and repair disclosure
 
@@ -42,10 +42,10 @@ The [frozen decision output](docs/decision-output.md) records the material input
 python -m unittest discover -s tests -v
 ```
 
-The seven tests include a corporate-to-investment changed-input response, beta repricing, direct API driver bounds, invalid and future-dated shared inputs, an AI-output rejection, and a synthetic case where the AI classification changes the action. See `docs/validation-and-ai-use.md` for results and pending student-owned evidence.
+The seven tests include a corporate-to-investment changed-input response, beta repricing, direct API driver bounds, invalid and future-dated shared inputs, an AI-output rejection, and a synthetic case where the AI classification changes the action. I document the results and remaining evidence in `docs/validation-and-ai-use.md`.
 
 ## Decision limits and next evidence
 
-This working build cannot establish a JNJ-specific beta at the frozen date, current JNJ cash/debt from the FY2025 opening bridge, or unaccrued litigation cash costs. The 5% ERP and student-selected investment thresholds remain open to committee challenge. The system verdict stays **revise** on the frozen base. The student completed the [AI-off prediction](docs/locked-prediction.md) and committed it before the designated WACC run; the results and reconciliation are in [the validation record](docs/validation-and-ai-use.md). Videos, transcripts, and final submission links remain to be completed.
+This working build cannot establish a JNJ-specific beta at the frozen date, current JNJ cash/debt from the FY2025 opening bridge, or unaccrued litigation cash costs. My 5% ERP and investment thresholds remain open to committee challenge. The system verdict stays **revise** on the frozen base. I completed the [AI-off prediction](docs/locked-prediction.md) and committed it before the designated WACC run; I recorded the results and reconciliation in [the validation record](docs/validation-and-ai-use.md). I uploaded [Video 1](https://youtu.be/3sUIZcGjdFA), [Video 2](https://youtu.be/IdEtfvmlGRQ), and [Video 3](https://youtu.be/OYCMYH9EaS8). Timestamped [Video 1](transcript-video-1.txt), [Video 2](transcript-video-2.txt), and [Video 3](transcript-video-3.txt) transcripts are on GitHub. I still need to complete my final audio review.
 
 Use [submission readiness](docs/submission-readiness.md) to track the remaining evidence and final access checks.
