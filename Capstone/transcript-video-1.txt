@@ -1,0 +1,47 @@
+Capstone Video 1 — transcript
+Video: https://youtu.be/3sUIZcGjdFA
+Duration: 5:06
+Source: local recording; speech-to-text corrected for names and finance terms.
+
+[00:02] So I used OpenAI Codex to help me adapt my Project 1 model, research, source corrections, and build and test the Capstone app, and then draft documentations.
+[00:13] I used Purdue GenAI Studio to help inside the app to review a Johnson & Johnson legal disclosure, and I checked its output against the filings.
+[00:22] The analysis and committee decision are mine, and this is educational work, not investment advice.
+[00:28] So I started with my Project 1 Johnson & Johnson 3 statement forecast and FCFF valuation engine.
+[00:35] I didn't reuse any parts of Project 2 or build a valuation system from scratch.
+[00:41] Project 1 could show a value and let an analyst change drivers, but the committee action was mainly written in the memo.
+[00:49] For this Capstone, I added an investment decision layer.
+[00:53] It takes the corporate model's value per share and forecast cash flows, compares them with a dated JNJ price, and then calculates a margin of safety and tests a downside case with WACC raised by 75 basis points.
+[01:07] It also checks whether the inputs are reliable enough for the decision.
+[01:13] Codex helped me inspect the WACC inputs against their sources.
+[01:16] In Project 1, I had labeled 4.84% as a 10-year Treasury yield.
+[01:21] The September 10th Treasury table shows that 4.84% was a 7-year yield.
+[01:28] The 10-year yield was 4.95%.
+[01:32] I checked the data table and corrected the model.
+[01:35] On a legacy beta basis, WACC moved from about 5.88% to 5.98% and the DCF value moved from about $373 to $360 per share.
+[01:47] The larger problem was the beta.
+[01:50] My Project 1 model used a beta of 0.24, described only as a rounded provider estimate.
+[01:55] I still cannot determine a dated provider or reproduce the calculations.
+[02:01] A dated NYU Stern table gives industry betas of 0.91 for healthcare and 0.98 for pharmaceuticals.
+[02:08] Those are comparisons and they are not specific for JNJ.
+[02:16] Holding the other model inputs fixed, they produce much lower values of around $161 per share.
+[02:26] That sensitivity made me unwilling to treat the attractive 0.24 beta valuation as a reliable buy signal.
+[02:34] The app's Purdue AI call does a different job.
+[02:41] It reads a short-sourced summary of JNJ's talc disclosure and classifies whether the stated reserve bounds future cash exposure.
+[02:50] This is a qualitative interpretation that the valuation formulas cannot do.
+[02:55] The code requires a structured answer, a short exact quote from the supplied summary and a reason.
+[03:01] It rejects an answer that claims the default disclosure proves the loss is bounded.
+[03:06] I ran the real Purdue API, and it returned ongoing with evidence that potential loss beyond amounts accrued cannot be estimated.
+[03:16] I agree that the filing does not establish a firm limit on future loss, but I challenged the way the AI presented its evidence.
+[03:23] That exact wording came from my analyst written summary, not a verbatim quote from the SEC filing.
+[03:30] I checked the filing itself and I found supporting evidence for the unresolved loss conclusion.
+[03:36] I kept the ongoing classification, but I changed the label so the app makes it clear it's quoting my summary and not the SEC filing.
+[03:43] I also would not turn the AI's may exceed the reserve into prediction that the reserve definitely will be insufficient.
+[03:51] At the frozen on September 10th price of $266.35, the legacy beta-based model shows about 26% margin of safety.
+[04:02] The base case cleared my 25% minimum margin of safety and the downside case stayed within my 15% maximum modeled loss.
+[04:11] The app shows the numerical passes alongside the failed evidence gate.
+[04:15] Even though both numerical checks passed, I'd keep J&J on watch and hold off on investing for now.
+[04:22] I couldn't verify the beta, and the filing didn't establish a limit on potential talc losses. Separately, I'd revise the system before the committee relies on it.
+[04:31] To reconsider, I would need a dated defensible J&J beta or an explicitly approved proxy or fresh cash and debt bridge and operating forecast and a new run at matching price date.
+[04:43] The app cannot estimate the unaccrued legal loss or prove its forecast will occur.
+[04:49] The course training case reconciliation is also not completed and I do not present it as a passed test.
+[04:57] AI helped me build and challenge the evidence more quickly. The choice to leave the gates closed is mine.

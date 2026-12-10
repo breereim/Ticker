@@ -1,0 +1,54 @@
+Capstone Video 2 — transcript
+Video: https://youtu.be/IdEtfvmlGRQ
+Duration: 8:05
+Source: local recording; speech-to-text corrected for names and finance terms.
+
+[00:02] I used OpenAI Codex to help me adapt my Project One model, research, source, corrections, and build and test the Capstone app, and then also draft documentation.
+[00:12] I used Purdue GenAI Studio inside the app to review Johnson and Johnson legal disclosure, and I checked its output against the filing.
+[00:20] The analysis and committee decisions are mine, and this is educational work and not for investment purposes.
+[00:27] Our viewer can start the Python app by using my readme. It uses the Python standard library so there are no packages that are needed to be installed, and the app starts on a frozen September 10, 2026 J&J case with a $266.35 unadjusted closing price.
+[00:46] The interface shows the valuation, downside calculation, accounting checks, investment gates, and separate recommendations for J&J, and for whether to use the system.
+[00:57] The code has five main parts. The files that are named jnj_project1_fcff.py is the reused Project One five-year, three-statement, and FCFF valuation engine.
+[01:12] App.py serves the interface and validates requests. Decision.py is the new investment layer.
+[01:21] ai_review.py handles the Guard and Purdue call and tests/test_capstone.py tests the integration. I didn't use any of my Project Two code for this.
+[01:32] The important connection is the actual data flow. The corporate engine produces forecast-free cash flow, a DCF value per share, WACC, and accounting checks, and evaluate_decision consumes the model and output and the dated market price.
+[01:48] The margin of safety is one minus price divided by the DCF value.
+[01:54] The investment layer reruns the same corporate cash flows with WACC 75 basis points higher. This is the one-input downside case. It does not lower growth or margins at the same time.
+[02:09] The downside result is compared with the observed price. The base case must clear my proposed 25% minimum margin of safety and the downside case must stay within my proposed 15% maximum modeled loss.
+[02:23] Those are committee policies and not facts proven by the market.
+[02:28] The function also checks accounting, align dates, beta documentation, and the legal disclosure review. Its output contains a pass or fail for each gate, the JNJ action, and a separate verdict on the system.
+[02:43] The browser controls are intentionally bounded. The five annual revenue growth rates can move together by only one percentage point in either direction.
+[02:53] WACC and terminal growth have documented ranges. validate_drivers applies those limits to direct API requests, and so bypassing the visible controls does not bypass the rule.
+[03:05] The underlying engine checks, the opening balance, annual balance sheets, and cash flow ties, minimum cash, and the DCF bridge.
+[03:14] For example, when the terminal growth is set at or above the WACC, the model rejects the combination instead of showing misleading values.
+[03:23] Purdue GenAI Studio does one of the qualitative jobs that the formulas cannot. It classifies whether the supplied sourced talc disclosure summary establishes a limit on future litigation cash exposure.
+[03:37] The prompt asks for exactly three fields, status, evidence, and reason. The allowed statuses are bounded, ongoing, and unclear.
+[03:45] The code checks that the response is valid JSON with only those fields, that the evidence is an exact short span from the supplied summary, and that a bounded answer does not contradict the statement that loss beyond accrual cannot be estimated.
+[04:00] It also requires an SEC filing link and a filing date. If the call fails or the output is invalid, the disclosure gate stays closed.
+[04:08] The model cannot set WACC price, forecast, cash flows, or the policy thresholds. The actual Purdue response was ongoing.
+[04:17] I checked the filing and kept the classification. I also changed the app label to make clear the quoted evidence came from my summary, not verbatim from the SEC filing.
+[04:29] The response cannot estimate future talc costs.
+[04:32] The seven automated tests cover more than whether a page loads. One lowers the corporate revenue growth path by one percentage point and checks that the investment margin of safety and downside value both fall.
+[04:45] Another reprices the same cash flows at a higher sector beta. The shared date test rejects an invalid price date.
+[04:54] The AI guard test rejects a bounded answer that contradicts the disclosure. A synthetic $100 price test shows that when other gates clear, changing the AI status changes the action.
+[05:05] That $100 is test data, not a J&J market price.
+[05:09] For the lock change input record, I wrote my prediction with an AI off and committed it to GitHub before the run.
+[05:16] The commit is linked to the validation record and I predicted that raising WACC from 5.98% to 6.48% would lower base margin of safety and downside value.
+[05:29] The run confirmed all three of these were true. The base DCF value fell from $359.78 to $306.66 per share.
+[05:39] Margin of safety fell from 25.97% to 13.14% and downside value fell from $285.39 to $250.48.
+[05:51] The 25% margin gate changed from pass to fail, while the overall JNJ action stayed watch or defer because other gates were already closed.
+[06:01] My original explanation said higher WACC left less cash to spend. That was wrong. WACC is a discount rate in this test.
+[06:09] The forecast cash flow stayed the same and their present value fell. I recorded that correction from the run without rewriting pre-run predictions.
+[06:17] The seven tests passed and separate cold run started the app in a fresh temporary directory using Python isolated mode.
+[06:27] That run checked app startup, the frozen decision, a corporate-to-investment change, a beta contradiction, and an invalid WACC and terminal-growth combination.
+[06:36] It did not call Purdue AI. The real Purdue AI response is documented separately in decision-output.md.
+[06:42] And that records the frozen result so a reviewer can inspect the main numbers without running the app.
+[06:49] The largest unresolved issue is the legacy 0.24 J&J beta, which lacks a data provider or reproducible calculation.
+[06:58] It yields a $359.78 base DCF, while two dated industry-beta comparisons yield about $171 and $161.
+[07:08] They are not verified J&J replacements, but they show why the base upside is unreliable.
+[07:15] The base case cleared my 25% minimum margin of safety and the downside case stayed within my 15% maximum modeled loss.
+[07:24] The beta source gate and the disclosure-risk gate did not clear.
+[07:27] I'd keep J&J on watch and hold off on investing for now and I would revise the system before the committee relies on it.
+[07:34] I would need a dated defensible beta or an approved proxy, a refreshed cash and debt bridge, and a new run at matching price and date to reconsider.
+[07:43] The app can also not estimate unaccrued legal losses or provide forecasts that will occur.
+[07:49] It reports the failed gates so that the committee can see those limits.

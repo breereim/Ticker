@@ -1,0 +1,45 @@
+Capstone Video 3 — transcript
+Video: https://youtu.be/OYCMYH9EaS8
+Duration: 7:24
+Source: local recording; speech-to-text corrected for names and finance terms.
+
+[00:00, on screen] AI use: OpenAI Codex helped build this app; Purdue GenAI Studio is the in-app disclosure interpreter.
+[00:00, on screen] The analysis and committee decision are mine; educational use, not investment advice.
+
+[00:03] Okay, so I used OpenAI Codex to help me adapt my Project One model and then do some research and fix what I had already done.
+[00:13] And then I also use Purdue GenAI Studio within the app to help with some of the legal disclosure for Johnson and Johnson.
+[00:23] And so this is what I continue to build upon, and this is where you can call on the Purdue API, and then this is just the rest of the information from my app.
+[00:35] So to start, we're going to mostly look here in the valuation to investment handoff part.
+[00:45] And as you can see right now, the base DCF is 359.78, the margin of safety is 26%. And then there's some other information, including the WACC, which is 6%.
+[01:00] So this is all based off the September 10, 2026 value.
+[01:08] And as you can see, if I lower the revenue growth path shift, and then I recalculate, we have some changes.
+[01:20] The base value falls to $349.15. And at that same 266.35 price, the margin of safety falls from 25.97% to about 23.7% right here.
+[01:40] And that is below my minimum of 25% margin of safety.
+[01:49] And so then you can see the action stays at watch or defer because other checks had already failed. And so now I'm going to reset it.
+[02:00] And if I move my terminal growth rate up to 6%, and I recalculate, the things here don't change. But if you go back to the top, you can see there's an error.
+[02:12] It says the terminal growth must be positive and below the WACC. And because it's at 6%, it's now above, and now the terminal growth at 6% is above my rough 5.98% WACC.
+[02:29] And so the app rejects that combination instead of producing a misleading value. So now I'm going to reset them again.
+[02:38] And so the base case cleared my 25% minimum margin of safety.
+[02:43] It is 25.97% at the frozen price, and my downside changes only the WACC raising it 75 basis points while keeping the forecast cash flows fixed.
+[02:56] And it gives $285.39 per share, about 7.2% above the price. So the downside case stayed within my 15% maximum modeled loss.
+[03:08] These thresholds are my proposed committee policy, not a guarantee of safety.
+[03:13] And even though both numerical checks passed, I keep J&J on watch and hold off on investing. I couldn't verify the beta and the filing didn't establish a limit on the potential talc losses within that lawsuit because
+[03:30] you don't know how much you could get sued for and what the court will find you guilty of.
+[03:35] So separately, I'd revise the system before the committee relies on it.
+[03:40] The legacy beta of 0.24 has no named, dated provider or reproducible calculation.
+[03:53] Two dated industry-beta comparisons lower DCF value to around $171 and $161 per share, below JNJ's frozen price.
+[04:10] Purdue review, which is down here, classified the talc exposure as ongoing and kept as ongoing.
+[04:20] I checked the filing and kept that classification but changed the app label to make it clear that its evidence quote came from my analyst summary, not verbatim from the SEC filing.
+[04:32] And the 3.4 billion reserve may be sufficient, but the filing does not establish its bounds on future cash costs.
+[04:41] Before the designated test, I committed my AI-off prediction to GitHub: raising WACC from the displayed 5.98% to 6.48% would lower value, margin of safety, and downside value. All three fell.
+[04:56] Base DCF value moved from $359.78 to $306.66 per share, and margin of safety fell from 25.97% to 13.14%. That changed the 25% margin check from pass to fail.
+[05:13] The overall action stayed watch or defer because the beta and the disclosure checks had already failed.
+[05:19] I also corrected my explanation. A higher WACC did not leave the company with less cash to spend. It discounted the same forecast cash flows more heavily, lowering their present value.
+[05:31] I recorded that correction without changing my locked prediction.
+[05:36] Overall, I would reconsider J&J after the committee accepts a dated J&J beta or justified proxy, refreshes the cash and debt bridge and operating forecast, and checks the equity risk premium and debt cost basis.
+[05:59] I would also want two consecutive quarters supporting the operating assumptions. Then I would rerun both investment checks at a matching, sourced price date and require an analyst-checked disclosure review.
+[06:11] If better supported inputs put value below price, then the action becomes to then the action becomes to not initiate and for the system, I would reconsider conditional approval.
+[06:24] Once those inputs, source dates, and policy thresholds are resolved, I would consider conditional approval. I would keep revise while material inputs remain unsupported, defer if a necessary source is temporarily unavailable, and reject if the accounting or shared-input checks cannot be repaired.
+[06:42] The system cannot establish current cash and debt from the 2025 fiscal year starting balances forecast accuracy or unaccrued legal losses and about 80% of the enterprise value comes from terminal value.
+[06:57] So discount rate and growth assumptions matter a lot.
+[07:01] The course training case reconciliation is not done and I do not count it as a passed test with the lack of data.
