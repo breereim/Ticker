@@ -1,6 +1,6 @@
 # JNJ valuation input audit — working analysis
 
-Date checked: December 1–2, 2026. Frozen valuation date: September 10, 2026. This is an exploratory, AI-assisted repair record. It is **not** the capstone's required student-written, AI-off Locked Changed-Input Record. The frozen **$266.35** JNJ market reference is the *unadjusted* September 10 close in [Yahoo Finance's historical table](https://finance.yahoo.com/quote/JNJ/history/); an independent [ChartExchange historical table](https://chartexchange.com/symbol/nyse-jnj/historical) reports the same close. The September 9 $267.08 close belongs to an earlier Project 1 research version.
+Date checked: December 1–2, 2026. Frozen valuation date: September 10, 2026. This is my exploratory, AI-assisted repair record. It is **not** my required AI-off Locked Changed-Input Record. The frozen **$266.35** JNJ market reference is the *unadjusted* September 10 close in [Yahoo Finance's historical table](https://finance.yahoo.com/quote/JNJ/history/); an independent [ChartExchange historical table](https://chartexchange.com/symbol/nyse-jnj/historical) reports the same close. The September 9 $267.08 close belongs to an earlier Project 1 research version.
 
 ## Risk-free rate correction
 
@@ -24,10 +24,10 @@ The code holds the operating forecast, 5.0% equity risk premium, debt cost, mark
 
 ## Equity risk premium and other limits
 
-The model's 5.0% ERP is a **student judgment**, not a sourced September 2026 market observation. As a dated comparison available before the valuation, [Damodaran's historical implied ERP table](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html) reports **4.23% for 2025**, in its January 2026 update. The 5.0% choice is 0.77 percentage points above that benchmark; the capstone must explain why it keeps or changes that buffer. The implied ERP uses a different estimation method from a long-run premium assumption, so the two values are not interchangeable.
+The model's 5.0% ERP is **my judgment**, not a sourced September 2026 market observation. As a dated comparison available before the valuation, [Damodaran's historical implied ERP table](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html) reports **4.23% for 2025**, in its January 2026 update. My 5.0% choice is 0.77 percentage points above that benchmark; I must explain why I keep or change that buffer. The implied ERP uses a different estimation method from a long-run premium assumption, so the two values are not interchangeable.
 
 The model uses a 4.50% JNJ note coupon as a proxy for current pre-tax borrowing cost. A coupon is not necessarily a September 2026 marginal borrowing yield; this remains a separate WACC challenge. The older Project 1 DCF research note uses $267.08 and an earlier $320.59 DCF, while the final Project 1 engine uses the September 10 $266.35 price and a linked pro-forma DCF. Keep the model versions and dates distinct.
 
 ## Decision-use implication
 
-This repair does **not** settle the capstone action or margin-of-safety threshold. Before adopting the system for a JNJ initiation decision, obtain a dated, reproducible JNJ-specific beta estimate or explicitly defend the sector-based proxy choice, and test the ERP and debt-cost choices. The old low/high DCF cases change several inputs at once and remain unsuitable as the investment rule's downside gate. The capstone needs single named input moves and a fresh student-authored Locked Changed-Input Record committed before its designated run.
+This repair does **not** settle my capstone action or margin-of-safety threshold. Before adopting the system for a JNJ initiation decision, I need a dated, reproducible JNJ-specific beta estimate or an explicitly defended sector proxy, plus tested ERP and debt-cost choices. The old low/high DCF cases change several inputs at once and remain unsuitable as my investment rule's downside gate. I later documented single named input moves and my AI-off Locked Changed-Input Record in `validation-and-ai-use.md`.
