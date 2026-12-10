@@ -10,11 +10,11 @@
 | 4 | Decision memo | [decision-memo.md](https://github.com/breereim/Ticker/blob/main/Capstone/docs/decision-memo.md). |
 | 5 | Validation and AI use, including locked record | [validation-and-ai-use.md](https://github.com/breereim/Ticker/blob/main/Capstone/docs/validation-and-ai-use.md); [immutable AI-off prediction commit](https://github.com/breereim/Ticker/commit/ff8a81a4fb62a6d8ca499723a721c60b7b1b9b5b). |
 | 6 | Video 1 — build with AI, maximum 6:00 | [Capstone Video 1](https://youtu.be/3sUIZcGjdFA), 5:06. |
-| 7 | Corrected Video 1 transcript | [transcript-video-1.txt](https://github.com/breereim/Ticker/blob/main/Capstone/transcript-video-1.txt) — final audio review pending. |
+| 7 | Video 1 transcript | [transcript-video-1.txt](https://github.com/breereim/Ticker/blob/main/Capstone/transcript-video-1.txt)  |
 | 8 | Video 2 — technical overview, maximum 10:00 | [Capstone Video 2](https://youtu.be/IdEtfvmlGRQ), 8:05. |
-| 9 | Corrected Video 2 transcript | [transcript-video-2.txt](https://github.com/breereim/Ticker/blob/main/Capstone/transcript-video-2.txt) — final audio review pending. |
+| 9 | Video 2 transcript | [transcript-video-2.txt](https://github.com/breereim/Ticker/blob/main/Capstone/transcript-video-2.txt)  |
 | 10 | Video 3 — committee presentation, maximum 8:00 | [Capstone Video 3](https://youtu.be/OYCMYH9EaS8), 7:24; running app and face visible at opening. |
-| 11 | Corrected Video 3 transcript | [transcript-video-3.txt](https://github.com/breereim/Ticker/blob/main/Capstone/transcript-video-3.txt) — final audio review pending. |
+| 11 | Video 3 transcript | [transcript-video-3.txt](https://github.com/breereim/Ticker/blob/main/Capstone/transcript-video-3.txt) |
 | 12 | Optional deployed output | Not used; the Python app runs locally. |
 | 13 | Launch-post draft | [launch-post.md](https://github.com/breereim/Ticker/blob/main/Capstone/docs/launch-post.md). |
 | 14 | Load-bearing AI component pointer | [ai_review.py — `assess`, `call_purdue`, `validate_output`](https://github.com/breereim/Ticker/blob/main/Capstone/ai_review.py); [validation evidence](https://github.com/breereim/Ticker/blob/main/Capstone/docs/validation-and-ai-use.md#in-app-generative-ai-and-guard). |
