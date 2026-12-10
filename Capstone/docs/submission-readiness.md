@@ -23,12 +23,3 @@ This page separates completed evidence from open work and decision limitations. 
 - The model uses FY2025 opening balances for a September 2026 decision date. It does not establish an interim cash/debt bridge or current forecast accuracy. The 5% ERP, 4.5% debt-cost proxy, 3% terminal growth, and committee thresholds still require defense before decision use.
 - **Course training-case reconciliation is not completed.** The published Week 3 answer is $27.4974/share, but its input set was not available locally. Do not describe this as a passed known-answer test. If the inputs become available, run and document the reconciliation or explain the missing evidence. It is an additional validation opportunity, not one of the capstone's seven base requirements.
 
-## Submission work still open
-
-- [ ] Refresh dated evidence if the decision date changes.
-- [ ] Check the spoken and on-screen opening statements, visibility settings, and captions on YouTube. Videos 1 and 2 exposed automatic caption tracks when checked; Video 3 did not. Upload or enable Video 3 captions and attach or link the reviewed transcript files.
-- [ ] Video 3 shows both required statements in the app at the opening, but its spoken opening does not repeat the ownership and education statement. Decide whether the visible statement satisfies the course instruction; rerecord if a spoken opening is required.
-- [ ] Verify the manifest's GitHub and YouTube links while signed out. The caption files remain local for YouTube Studio.
-- [ ] Attach the required Markdown files and transcripts in Brightspace and submit the manifest there.
-
-The local environment has a Python interpreter at `..\.venv\Scripts\python.exe`. No YouTube upload or Brightspace submission is claimed by this checklist.
